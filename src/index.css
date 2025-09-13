@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: white !important; 
+  font-size: 20px !important;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #2563eb !important;
+}
